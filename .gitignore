@@ -221,3 +221,40 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Local operating system and editor files
+.DS_Store
+.idea/
+.vscode/
+
+# Local environments and credentials
+.venv/
+.env.*
+!.env.example
+credentials.json
+credentials.*.json
+secrets.json
+secrets.yaml
+secrets.yml
+.credentials/
+.secrets/
+*.pem
+*.key
+
+# Generated model checkpoints and weights
+checkpoints/
+weights/
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.onnx
+
+# Local experiment outputs and large generated artifacts
+outputs/
+runs/
+wandb/
+mlruns/
+artifacts/
+data/local/
+data/raw/
